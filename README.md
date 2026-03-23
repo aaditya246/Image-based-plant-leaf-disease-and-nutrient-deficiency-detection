@@ -1,0 +1,1 @@
+# Image-based-plant-leaf-disease-and-nutrient-deficiency-detection
